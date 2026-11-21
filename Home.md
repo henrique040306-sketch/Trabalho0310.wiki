@@ -1,1 +1,3 @@
-Welcome to the Trabalho0310 wiki!
+### Etapa 2 — Persistência Local e Navegação Lateral
+- **US03 — Salvar e Sobrescrever Usuário Localmente:** Como usuário, quero que meus dados de cadastro (nome, e-mail e senha) sejam salvos localmente no dispositivo usando `SharedPreferences`, substituindo o cadastro anterior a cada novo registro, para que eu possa autenticar no sistema.
+- **US04 — Menu Lateral (Drawer Navigation):** Como usuário autenticado, quero visualizar meu nome e e-mail no menu lateral (`Drawer`) da tela principal em branco e ter uma opção de sair (`Logout`) para encerrar minha sessão com segurança.
